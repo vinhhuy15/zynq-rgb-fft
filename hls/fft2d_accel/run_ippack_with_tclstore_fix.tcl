@@ -3,7 +3,11 @@
 # the HLS-generated IP packager script.
 
 set workspace_root [file normalize "."]
-set user_tcl_store [file normalize "C:/Users/huyvi/AppData/Roaming/Xilinx/Vivado/2025.2/XilinxTclStore"]
+if {[info exists ::env(APPDATA)]} {
+    set user_tcl_store [file normalize [file join $::env(APPDATA) Xilinx Vivado 2025.2 XilinxTclStore]]
+} else {
+    set user_tcl_store [file normalize [file join $::env(HOME) .Xilinx Vivado 2025.2 XilinxTclStore]]
+}
 set appinit_file [file join $workspace_root hls fft2d_accel tclstore_support appinit.tcl]
 if {[file exists $appinit_file]} {
     source $appinit_file
