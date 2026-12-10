@@ -70,3 +70,21 @@ tmp/
 *.pdi
 __pycache__/
 .vitisWorkspace.json
+
+# HLS project: keep only the exported IP (impl/ip) and synthesis reports
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/.autopilot/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/.debug/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/csim/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/sim/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/impl/misc/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/impl/verilog/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/impl/vhdl/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/syn/verilog/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/syn/vhdl/
+hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/impl/ip/*.zip
+dfx_runtime.txt
+*.jou
+vitis/**/_ide/
+vitis/**/compile_commands.json
+**/.clangd
+vitis/**/src/README.txt

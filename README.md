@@ -127,10 +127,16 @@ for the log schema and measurement boundaries.
 | `paper/report_HWSW/` | Paper source, bibliography, figures, and compiled PDF |
 | `hls/fft2d_accel/results/` | Numerical checks and archived HLS evidence |
 
-Generated HLS/Vivado/Vitis workspaces, BSP sources, netlists, caches, and local
-office files are intentionally excluded from version control.
+Generated HLS/Vivado/Vitis workspaces, BSP sources, netlists and caches are not
+committed. The only HLS output kept is the packaged IP in
+`hls/fft2d_accel/fft2d_accel_rgb_prj/solution1/impl/ip`, because the Vivado
+project uses it as its IP repository.
 
 ## Team
 
 Giang Vĩnh Huy, Nguyễn Quang Nhơn, Phạm Đình Phước, Nguyễn Lâm Minh Nhật, and
 Đoàn Nhật Hoà — Department of Computer Engineering, HCMUTE.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
